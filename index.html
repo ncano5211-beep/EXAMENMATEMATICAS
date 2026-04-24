@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lección de Matemáticas</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="contenedor">
+
+    <!-- INICIO -->
+    <div id="inicio">
+        <h1>🎓 Bienvenido a la lección de matemáticas</h1>
+        <p class="subtitulo">Elige una opción para comenzar</p>
+
+        <div class="botones">
+            <button class="btn-suma" onclick="mostrar('suma')">➕ SUMAS</button>
+            <button class="btn-resta" onclick="mostrar('resta')">➖ RESTAS</button>
+            <button class="btn-serie" onclick="mostrar('serie')">🔢 SERIES NUMÉRICAS</button>
+        </div>
+    </div>
+
+    <!-- EJERCICIOS -->
+    <div id="examen" style="display:none;">
+
+        <h1 id="tituloOperacion">✏️ Resuelve</h1>
+
+        <div id="preguntas"></div>
+
+        <div class="botones-finales">
+            <button class="btn-final" onclick="calificar()">✅ VER RESULTADO</button>
+            <button class="btn-volver" onclick="regresarInicio()">🏠 REGRESAR AL INICIO</button>
+        </div>
+
+        <div id="resultado"></div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
